@@ -1,0 +1,22 @@
+# The notebook's data: source PDFs, OCR output, the log and the job files
+data/
+
+# Secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS and Windows
+.DS_Store
+._*
+Thumbs.db
