@@ -1,0 +1,11 @@
+# Python 3.11+ (pandas 3 needs it). Tested on macOS with Python 3.13 and the
+# versions listed in README.md.
+# The lower bounds of pypdf, tqdm and jupyterlab leave out versions with known
+# security advisories (OSV, December 2026).
+
+mistralai>=3.11,<4
+pandas>=3.0,<4
+polars>=1.0,<3
+pypdf>=7.3.1,<8
+tqdm>=4.66.3,<5
+jupyterlab>=4.6.4,<5
